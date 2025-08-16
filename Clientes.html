@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferreteria El Martillo</title>
+    <link rel="stylesheet" href="./css/clienteStyle.css">
+</head>
+<body>
+  <!-- Encabezado -->
+  <header>
+   <div class="logo">
+    <div class="logo-img">
+      <img src="./image/martillo.jpg" alt=""
+      width="35px" height="30px">
+    </div>
+    <div class="logo-text">
+      Ferreteria <br>El Martillo
+    </div>
+   </div>
+   <div class="header-title">
+    Sistema de Gestión Integral
+   </div>
+  </header>  
+  <!-- Barra de Navegación -->
+  <nav>
+    <ul class="nav-buttons">
+     <li> <a href="index.html" class="nav-btn">Inicio</a> </li>
+     <li> <a href="#" class="nav-btn-selected">Clientes</a> </li>
+     <li> <a href="productos.html" class="nav-btn">Productos</a> </li>
+     <li> <a href="facturacion.html" class="nav-btn">Facturación</a> </li>
+    </ul>
+  </nav>
+  <!-- Pagina Principal -->
+  <main class="page">
+   <section class="card">
+      <h2>Registro de clientes</h2>
+      <form onsubmit="return false" aria-label="Formulario de registro de clientes"> 
+        <div class="field">
+            <label for="Nombre Completo">Nombre Completo:</label>
+            <input class="input" type="text" id="Nombre Completo" name="Nombre Completo" placeholder="Nombre completo" required>
+        </div>   
+        <div class="row" style="margin-top: 10px;">
+            <div class="field">
+                <label for="Identificació">Identificación:</label>
+                <input class="input" type="text" id="Identificació" name="Identificació" placeholder="Identificació" required>
+            </div>
+            <div class="field">
+                <label for="Telefono">Telefono:</label>
+                <input class="input" type="tel" id="Telefono" name="Telefono" placeholder="555-555-555" required>
+            </div>
+         </div>
+        <div class="field" style="margin-top: 10px;">
+            <label for="Email">Email:</label>
+            <input class="input" type="email" id="Email" name="Email" placeholder="cliente@example.com" required>
+        </div>
+
+       <div class="field" style="margin-top:10px">
+          <label for="dir">Dirección</label>
+          <textarea id="dir" class="textarea" placeholder="Calle, número, ciudad"></textarea>
+        </div>
+
+        <div class="field" style="margin-top: 10px;">
+            <label for="tipo">Tipo cliente:</label>
+            <select id="tipo" name="tipo" required class="select">
+                <option value="">Regular</option>  
+                <option value="">Frecuente</option>  
+                <option value="">Mayorista</option>  
+                <option value="">Corporativo</option>  
+            </select>
+        </div>
+        <div style="margin-top:14px">
+          <button class="btn" type="submit">Registrar Cliente</button>
+        </div>
+    </form>
+        
+     <!-- Tabla -->
+      <h3 style="margin:22px 0 10px">Clientes Registrados</h3>
+      <div style="overflow:auto">
+        <table class="table" aria-label="Listado de clientes">
+          <thead>
+            <tr>
+              <th>Nombre</th>
+              <th>Identificación</th>
+              <th>Teléfono</th>
+              <th>Tipo</th>
+              <th>Acciones</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Juan Pérez</td>
+              <td>123456789</td>
+              <td>555-1234</td>
+              <td>Frecuente</td>
+              <td>
+                <button class="btn small secondary" type="button">Editar</button>
+                <button class="btn small light" type="button">Eliminar</button>
+              </td>
+            </tr>
+            <tr>
+              <td>María Rodríguez</td>
+              <td>987654321</td>
+              <td>555-5678</td>
+              <td>Mayorista</td>
+              <td>
+                <button class="btn small secondary" type="button">Editar</button>
+                <button class="btn small light" type="button">Eliminar</button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      
+    </section>
+    <!-- Barra Lateral -->
+    <aside>
+      <h3>Ofertas Especiales</h3>
+      <div class="oferta">
+        <h4>Kit de Herramientas</h4>
+        <p>72 piezas con el maletín</p>
+        <p class="precio">Costo: $99999</p>
+      </div>
+      <div class="oferta">
+        <h4>Pinturas en oferta</h4>
+        <p>20% de descuentos en todas las marcas</p>
+      </div>
+    </aside>
+    
+  </main>
+  <!-- Pie de página -->
+  <footer>
+    <p>Desarrollado por <span class="developer">Sistemas Inteligentes</span></p>
+    <p>copyright &copy; 2025 version 1.0 Derechos Reservados</p>
+    <p>FERRETERIA EL MARTILLO - PROVIDENCIA</p>
+  </footer>
+</body>
+</html>
